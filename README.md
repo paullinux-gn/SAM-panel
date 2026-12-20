@@ -16,16 +16,16 @@ A GNOME Shell 51 extension for the top bar. Open Extensions → SAM-panel → Pr
 
 The Activities button’s workspace dots scale with the font size and use the text color and shadow strength.
 
-Transparency controls the panel tint. At 100% the tint disappears and blur remains visible. At 0% the panel is opaque and blur is suspended. Set blur to zero for a clear background. Shadow strength controls the opacity of a black text shadow. Symbolic icons may inherit the text color. Menus retain their theme.
+Transparency controls the panel tint. At 100% the tint disappears and blur remains visible. At 0% the panel is opaque and blur is suspended. Set blur to zero for a clear background. Shadow strength controls the black shadow behind panel text, standard status icons and workspace dots. Symbolic icons may inherit the text color. Menus retain their theme.
 
 Disable other top-panel blur effects before enabling SAM-panel. Large text can clip in themes with short panels.
 
 ## Install the release
 
-Download [SAM-panel 1.1](https://github.com/paullinux-gn/SAM-panel/releases/download/v1.1/SAM-panel-1.1.shell-extension.zip) and run this command in the download folder.
+Download [SAM-panel 1.2](https://github.com/paullinux-gn/SAM-panel/releases/download/v1.2/SAM-panel-1.2.shell-extension.zip) and run this command in the download folder.
 
 ```sh
-gnome-extensions install --force SAM-panel-1.1.shell-extension.zip
+gnome-extensions install --force SAM-panel-1.2.shell-extension.zip
 ```
 
 Log out and back in, then enable SAM-panel in Extensions.

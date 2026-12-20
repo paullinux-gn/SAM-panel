@@ -64,6 +64,10 @@ export default class SamPanel extends Extension {
                 font-size: ${fontSize}px;
                 text-shadow: ${shade};
             }
+            #panel.sam-panel StIcon,
+            #panel.sam-panel .panel-button StIcon {
+                icon-shadow: ${shade};
+            }
             #panel.sam-panel #panelActivities .workspace-dot {
                 background-color: ${ink};
                 width: ${dotSize}px;

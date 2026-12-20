@@ -2,7 +2,13 @@
 
 A GNOME Shell 51 extension for the top bar. Open Extensions → SAM-panel → Preferences to adjust the background and text while the extension is enabled.
 
+**Blur at 32 px**
+
 ![GNOME top panel with blurred wallpaper, white workspace dots and clock](screenshots/panel.png)
+
+**Blur off**
+
+![Same panel with sharp wallpaper visible through the top bar](screenshots/panel-clear.png)
 
 <p align="center">
   <img src="screenshots/preferences.png" width="590" alt="SAM-panel preferences showing background color, transparency, blur, font size, text color and shadow strength">
@@ -16,10 +22,10 @@ Disable other top-panel blur effects before enabling SAM-panel. Large text can c
 
 ## Install the release
 
-Download [SAM-panel 1.0](https://github.com/paullinux-gn/SAM-panel/releases/download/v1.0/SAM-panel-1.0.shell-extension.zip) and run this command in the download folder.
+Download [SAM-panel 1.1](https://github.com/paullinux-gn/SAM-panel/releases/download/v1.1/SAM-panel-1.1.shell-extension.zip) and run this command in the download folder.
 
 ```sh
-gnome-extensions install SAM-panel-1.0.shell-extension.zip
+gnome-extensions install --force SAM-panel-1.1.shell-extension.zip
 ```
 
 Log out and back in, then enable SAM-panel in Extensions.

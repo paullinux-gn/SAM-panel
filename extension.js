@@ -1,3 +1,4 @@
+import Clutter from 'gi://Clutter';
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import Shell from 'gi://Shell';
@@ -18,7 +19,15 @@ export default class SamPanel extends Extension {
         this._effect = new Shell.BlurEffect({
             mode: Shell.BlurMode.BACKGROUND, brightness: 1,
         });
-        Main.panel.add_effect(this._effect);
+        this._backdrop = new St.Widget({reactive: false});
+        // Keep the backdrop out of the vertical panel box’s height calculation.
+        this._group = new Clutter.Actor({width: 0, height: 0});
+        this._group.add_child(this._backdrop);
+        this._backdrop.add_effect(this._effect);
+        Main.layoutManager.panelBox.insert_child_at_index(this._group, 0);
+        const resize = () => this._backdrop.set_size(Main.panel.width, Main.panel.height);
+        this._resize = Main.panel.connect('notify::allocation', resize);
+        resize();
         Main.panel.add_style_class_name('sam-panel');
         this._dir = GLib.dir_make_tmp('sam-panel-XXXXXX');
         this._changed = this._settings.connect('changed', () => this._update());
@@ -86,7 +95,10 @@ export default class SamPanel extends Extension {
         this._settings.disconnect(this._changed);
         this._context.disconnect(this._scale);
         this._context.disconnect(this._themeChanged);
-        Main.panel.remove_effect(this._effect);
+        Main.panel.disconnect(this._resize);
+        this._group.destroy();
+        this._group = null;
+        this._backdrop = null;
         Main.panel.remove_style_class_name('sam-panel');
         this._unload();
         GLib.rmdir(this._dir);

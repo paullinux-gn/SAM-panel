@@ -1,0 +1,31 @@
+# SAM-panel
+
+A GNOME Shell 51 extension for the top bar. Open Extensions → SAM-panel → Preferences to adjust the background and text while the extension is enabled.
+
+The Activities button’s workspace dots scale with the font size and use the text color and shadow strength.
+
+Transparency controls the panel tint. At 100% the tint disappears and blur remains visible. At 0% the panel is opaque and blur is suspended. Set blur to zero for a clear background. Shadow strength controls the opacity of a black text shadow. Symbolic icons may inherit the text color. Menus retain their theme.
+
+Disable other top-panel blur effects before enabling SAM-panel. Large text can clip in themes with short panels.
+
+## Install the release
+
+Download [SAM-panel 1.0](https://github.com/paullinux-gn/SAM-panel/releases/download/v1.0/SAM-panel-1.0.shell-extension.zip) and run this command in the download folder.
+
+```sh
+gnome-extensions install SAM-panel-1.0.shell-extension.zip
+```
+
+Log out and back in, then enable SAM-panel in Extensions.
+
+## Build and install
+
+Run these commands from the source directory.
+
+```sh
+glib-compile-schemas --strict schemas
+gnome-extensions pack --force .
+gnome-extensions install sam-panel@paullinux-gn.shell-extension.zip
+```
+
+Log out and back in for GNOME Shell to discover the extension. Enable SAM-panel in Extensions. Disabling it removes the blur and styling while retaining preferences.

@@ -1,0 +1,10 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.sam-panel" path="/org/gnome/shell/extensions/sam-panel/">
+    <key name="panel-color" type="s"><default>'#191922'</default></key>
+    <key name="transparency" type="i"><range min="0" max="100"/><default>65</default></key>
+    <key name="blur" type="i"><range min="0" max="100"/><default>32</default></key>
+    <key name="font-size" type="i"><range min="8" max="22"/><default>14</default></key>
+    <key name="text-color" type="s"><default>'#ffffff'</default></key>
+    <key name="shadow" type="i"><range min="0" max="100"/><default>55</default></key>
+  </schema>
+</schemalist>

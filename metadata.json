@@ -1,0 +1,10 @@
+{
+  "uuid": "sam-panel@paullinux-gn",
+  "name": "SAM-panel",
+  "url": "https://github.com/paullinux-gn/SAM-panel",
+  "description": "Customize the GNOME top panel with live background blur, tint, transparency and text styling.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.sam-panel",
+  "version": 1,
+  "version-name": "1.0"
+}

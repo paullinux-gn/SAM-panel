@@ -2,6 +2,12 @@
 
 A GNOME Shell 51 extension for the top bar. Open Extensions → SAM-panel → Preferences to adjust the background and text while the extension is enabled.
 
+![GNOME top panel with blurred wallpaper, white workspace dots and clock](screenshots/panel.png)
+
+<p align="center">
+  <img src="screenshots/preferences.png" width="590" alt="SAM-panel preferences showing background color, transparency, blur, font size, text color and shadow strength">
+</p>
+
 The Activities button’s workspace dots scale with the font size and use the text color and shadow strength.
 
 Transparency controls the panel tint. At 100% the tint disappears and blur remains visible. At 0% the panel is opaque and blur is suspended. Set blur to zero for a clear background. Shadow strength controls the opacity of a black text shadow. Symbolic icons may inherit the text color. Menus retain their theme.
